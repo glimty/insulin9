@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Insulin Glimthy - Suplemen Herbal</title>
+  <style>
+    :root {
+      --hijau: #1b7a4c;
+      --hijau-muda: #eaf6f0;
+      --putih: #ffffff;
+      --teks: #2b2b2b;
+    }
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--putih);
+      color: var(--teks);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 30px 10px;
+      animation: fadeIn 1.2s ease;
+    }
+    header h1 {font-size: 2rem; color: var(--hijau);}
+    main {display: flex; flex-direction: column; align-items: center; padding: 10px; animation: fadeInUp 1.2s ease;}
+    .produk {max-width: 900px; background: var(--putih); border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); overflow: hidden; transition: transform .3s ease;}
+    .produk:hover {transform: scale(1.01);}
+    .gambar-produk {width: 100%; background-color: var(--hijau-muda); display: flex; justify-content: center; align-items: center; padding: 20px;}
+    .gambar-produk img {max-width: 320px; height: auto; border-radius: 12px; animation: fadeIn 1.5s ease;}
+    .detail {padding: 24px;}
+    .detail h2 {color: var(--hijau); font-size: 1.5rem; margin-bottom: 10px;}
+    .harga {font-size: 1.8rem; font-weight: bold; color: var(--hijau); margin-top: 10px;}
+    .promo {background-color: var(--hijau-muda); padding: 14px; border-radius: 10px; margin: 16px 0; color: var(--hijau); font-weight: 600; text-align: center; animation: fadeIn 1.3s ease;}
+    ul {list-style: none; margin-top: 10px; color: #333;}
+    ul li {padding: 6px 0; border-bottom: 1px solid #f0f0f0;}
+    .cta {display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px;}
+    .btn {text-decoration: none; background-color: var(--hijau); color: var(--putih); padding: 12px 22px; border-radius: 8px; font-weight: 600; transition: background-color .3s ease;}
+    .btn:hover {background-color: #16693f;}
+    form {margin-top: 20px; display: flex; flex-direction: column; gap: 10px; align-items: center;}
+    input {padding: 10px; border: 1px solid #ccc; border-radius: 6px; width: 80%; max-width: 300px;}
+    .submit-btn {background-color: var(--hijau); color: var(--putih); border: none; padding: 12px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background-color .3s ease;}
+    .submit-btn:hover {background-color: #16693f;}
+    .wa-floating {position: fixed; bottom: 20px; right: 20px; background-color: #25D366; color: white; padding: 14px 16px; border-radius: 50%; font-size: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); text-decoration: none; transition: transform .3s ease; animation: fadeIn 2s ease;}
+    .wa-floating:hover {transform: scale(1.1);}
+    footer {text-align: center; font-size: 0.9rem; color: #555; padding: 30px 10px; margin-top: 20px; animation: fadeIn 1.5s ease;}
+    @keyframes fadeIn {from {opacity: 0;} to {opacity: 1;}}
+    @keyframes fadeInUp {from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);}}
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>Insulin Glimthy (60 Kapsul)</h1>
+    <p>Suplemen herbal alami membantu mengontrol gula darah dan meningkatkan kesehatan tubuh.</p>
+  </header>
+
+  <main>
+    <section class="produk">
+      <div class="gambar-produk">
+        <img src="gambar/insulin-glimthy.jpg" alt="Insulin Glimthy">
+      </div>
+      <div class="detail">
+        <h2>Manfaat Produk</h2>
+        <ul>
+          <li>Membantu mengontrol kadar gula darah</li>
+          <li>Meningkatkan produksi insulin alami</li>
+          <li>Mendukung fungsi hati dan metabolisme</li>
+          <li>Antioksidan alami dari bahan herbal pilihan</li>
+          <li>100% alami, halal, dan aman dikonsumsi</li>
+        </ul>
+        <div class="harga">Rp 390.000 / 1 Botol (60 kapsul)</div>
+        <div class="promo">🎁 Promo Spesial! Beli 2 Gratis 1 — Beli 3 Gratis 2 🎁</div>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/6282299487608?text=Saya%20tertarik%20membeli%20Insulin%20Glimthy%20-%201%20botol" target="_blank">Beli 1</a>
+          <a class="btn" href="https://wa.me/6282299487608?text=Saya%20mau%20promo%20Beli%202%20Gratis%201" target="_blank">Promo 2 + 1</a>
+          <a class="btn" href="https://wa.me/6282299487608?text=Saya%20mau%20promo%20Beli%203%20Gratis%202" target="_blank">Promo 3 + 2</a>
+        </div>
+
+        <!-- Form input -->
+        <form id="waForm" onsubmit="return kirimWA();">
+          <input type="text" id="nama" placeholder="Nama Anda" required>
+          <input type="tel" id="nomor" placeholder="Nomor Telepon" required>
+          <button type="submit" class="submit-btn">Pesan Sekarang</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/6282299487608?text=Halo,%20saya%20ingin%20tanya%20tentang%20produk%20Insulin%20Glimthy" class="wa-floating" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <footer><p>© 2025 Insulin Glimthy — Semua hak cipta dilindungi.</p></footer>
+
+  <script>
+    function kirimWA() {
+      const nama = document.getElementById('nama').value;
+      const nomor = document.getElementById('nomor').value;
+      const pesan = `Halo, saya ${nama} (No: ${nomor}). Saya ingin memesan produk Insulin Glimthy.`;
+      const url = `https://wa.me/6282299487608?text=${encodeURIComponent(pesan)}`;
+      window.open(url, '_blank');
+      return false;
+    }
+  </script>
+</body>
+</html>
